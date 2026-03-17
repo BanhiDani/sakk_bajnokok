@@ -37,9 +37,9 @@ export function gyozelmiSorrend(lista) {
   gyozGomb.addEventListener("click", function () {
     
     if(kattintasSzamolo % 2 == 0){
-    lista.sort((a, b) => a.gyozelmek_szama.localeCompare(b.gyozelmek_szama));
+    lista.sort((a, b) => a.gyozelmek_szama - b.gyozelmek_szama);
     }else{
-    lista.sort((a, b) => b.gyozelmek_szama.localeCompare(a.gyozelmek_szama));
+    lista.sort((a, b) => b.gyozelmek_szama - a.gyozelmek_szama);
     }
     megjelenit(lista);
     kattintasSzamolo++
